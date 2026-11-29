@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "kr.ai.patrol/yangsik",
+  "title": "양식 맞춤 (Yangsik)",
+  "description": "Korean Hangul (hwpx/hwp) documents in exact form: refill past forms, fit reports, check overflow.",
+  "version": "1.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://patrol.ai.kr/mcp"
+    }
+  ]
+}
