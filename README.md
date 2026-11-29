@@ -15,6 +15,15 @@ report with new content while tables, boxes and fonts stay put, or build a bulle
 - 쓰는 법 한 장(에이전트용): <https://patrol.ai.kr/yangsik/llms.txt> · OpenAPI: <https://patrol.ai.kr/yangsik/openapi.json>
 - 법령 인용을 확인하는 자매 서버: [yangsik-law-mcp](https://github.com/patrol-jev/yangsik-law-mcp)
 
+## 어떻게 다른가
+
+- **글을 지어내는 도구가 아닙니다. 틀을 잡아 줍니다.** 글은 AI 나 사람이 쓰고, 서버는 양식(층위 · 글머리 · 표 · 상자 · 글꼴)을 붙들고 한 줄에 드는지 잽니다.
+- **문서를 읽어 다른 형식으로 바꾸는 데서 끝나지 않습니다.** 나오는 것은 한글에서 그대로 열리는 hwpx 입니다.
+- **고쳐 쓸 때는 바뀌는 줄만 갈아 끼웁니다.** 남은 지난번 날짜 · 그대로 둔 숫자 · 넘친 줄을 코드가 짚습니다.
+
+It does not write your content. It holds the form: the AI writes the lines, the server keeps the
+frame (levels, bullets, tables, boxes, fonts) and measures every line before handing back hwpx.
+
 ## 붙이기
 
 **Claude**(claude.ai · 데스크톱): 설정 → 커넥터 → 커스텀 커넥터 추가 → 주소에 `https://patrol.ai.kr/mcp`.

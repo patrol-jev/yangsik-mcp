@@ -2,8 +2,23 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "kr.ai.patrol/yangsik",
   "title": "양식 맞춤 (Yangsik)",
-  "description": "Korean Hangul (hwpx/hwp) documents in exact form: refill past forms, fit reports, check overflow.",
-  "version": "1.1.0",
+  "description": "Korean hwpx forms held in shape: AI writes the lines, the server keeps the frame and measures each.",
+  "version": "1.2.0",
+  "websiteUrl": "https://patrol.ai.kr/yangsik",
+  "repository": {
+    "url": "https://github.com/patrol-jev/yangsik-mcp",
+    "source": "github",
+    "id": "1476396304"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/patrol-jev/yangsik-mcp/main/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "600x600"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
