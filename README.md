@@ -1,4 +1,4 @@
-# 양식 맞춤 (Yangsik) hwpx MCP server
+# 양식 맞춤 (Yangsik)
 
 <img src="logo.png" width="96" alt="">
 
@@ -42,12 +42,15 @@ claude mcp add --transport http yangsik https://patrol.ai.kr/mcp
 
 ## 도구 넷
 
-| 도구 | 하는 일 |
-|---|---|
-| `report_guide` | 층위(1. · □ · ㅇ · - · · · ※)마다 글머리와 한 줄 글 폭을 알려 줍니다. |
-| `fit_report` | 개조식 줄 · 표 · 사진 칸을 받아 그 모양의 hwpx 로 짓습니다. 넘친 줄(`over`)과 내려받기 주소를 돌려줍니다. |
-| `read_form` | 열쇠가 가리키는 지난 문서의 줄 번호 · 글 · 지난 날짜를 읽습니다. |
-| `fill_form` | 바뀌는 줄만 갈아 끼웁니다. 표 줄 더하기 · 빼기, 사진 갈기, 층위별 서식 바꾸기(`styles`)도 합니다. |
+| 도구 | 쓰는 때 | 받는 것 | 돌려주는 것 |
+|---|---|---|---|
+| `report_guide` | 새 보고서 ① | (열쇠) | 층위마다 글머리 · 한 줄 글 폭 |
+| `fit_report` | 새 보고서 ② | 줄 · 표 · 사진 칸 | hwpx 주소 · 넘친 줄 |
+| `read_form` | 고쳐 쓰기 ① | 열쇠 | 줄 번호 · 글 · 지난 날짜 |
+| `fill_form` | 고쳐 쓰기 ② | 열쇠 · 바뀐 줄 | hwpx 주소 · 새 열쇠 |
+
+- 층위는 1. · □ · ㅇ · - · · · ※ 입니다.
+- `fill_form` 은 줄 말고도 표 줄 더하기 · 빼기(`tables`) · 사진 갈기(`photos`) · 층위별 서식 바꾸기(`styles`)를 받습니다.
 
 코드가 짚어 주는 것: 줄 넘침(`over`) · 남은 지난번 날짜(`stale`) · 지난 값 그대로인 숫자(`keep`) · 다르게 띄어 쓴 말(`mixed`) · 표와 사진과 쪽에서 살핀 것(`checks`).
 
