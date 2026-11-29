@@ -1,4 +1,4 @@
-# 양식 맞춤 (Yangsik) — hwpx MCP server
+# 양식 맞춤 (Yangsik) hwpx MCP server
 
 <img src="logo.png" width="96" alt="">
 
@@ -17,7 +17,7 @@ report with new content while tables, boxes and fonts stay put, or build a bulle
 
 ## 붙이기
 
-**Claude**(claude.ai · 데스크톱) — 설정 → 커넥터 → 커스텀 커넥터 추가 → 주소에 `https://patrol.ai.kr/mcp`.
+**Claude**(claude.ai · 데스크톱): 설정 → 커넥터 → 커스텀 커넥터 추가 → 주소에 `https://patrol.ai.kr/mcp`.
 
 **Claude Code**
 
