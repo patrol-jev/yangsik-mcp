@@ -2,6 +2,8 @@
 
 <img src="logo.png" width="96" alt="">
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/patrol-jev-yangsik-mcp-jtndgc?v=20a826eed7238a24bc3c5f0985077637)](https://m8ven.ai/mcp/patrol-jev-yangsik-mcp-jtndgc?s=readme)
+
 한글(hwpx · hwp) 문서를 **모양까지 맞춰** 내는 원격 MCP 서버입니다.\
 글은 AI가 쓰고, 서버는 hwpx를 짓고 한 줄에 드는지 잽니다. 서버는 모델을 부르지 않습니다.
 
@@ -97,6 +99,21 @@ curl -s -F mode=key -F "name=원래 파일 이름" -F "base=@문서.hwpx" https:
 그 열쇠로 `read_form` → `fill_form`을 부르면 바뀐 줄만 갈아 끼운 hwpx가 나옵니다.\
 표 · 상자 · 글꼴은 그대로 둡니다.
 
+## 시험
+
+| 파일 | 들어 있는 것 |
+|---|---|
+| [`test/cases.json`](test/cases.json) | 지어낸 입력 셋(본보기 · 넘치는 줄 · 층위 안내) |
+| [`test/expected.json`](test/expected.json) | 그 답(도구 목록 · 줄 수 · 넘친 줄 · 쪽) |
+| [`test/check.test.mjs`](test/check.test.mjs) | 서버 답과 적어 둔 답을 견주는 시험 |
+
+```
+node test/check.test.mjs            # 서버 답이 적어 둔 답과 같은지
+node test/check.test.mjs --update   # 지금 답으로 적어 둔 답을 새로 씀
+```
+
+내려받기 주소처럼 부를 때마다 바뀌는 값은 견주지 않습니다.Node.js 18 이상, 의존 꾸러미는 없습니다.
+
 ## 알아 둘 것
 
 - 결과는 hwpx뿐입니다(docx · pdf로 내지 않습니다).
@@ -109,5 +126,5 @@ curl -s -F mode=key -F "name=원래 파일 이름" -F "base=@문서.hwpx" https:
 ## 이 저장소
 
 서버는 `https://patrol.ai.kr`에서 돌아갑니다.\
-이 저장소에는 쓰는 법 · 레지스트리 설명(`server.json`) · 본보기 입력이 있습니다.\
+이 저장소에는 쓰는 법 · 레지스트리 설명(`server.json`) · 본보기 입력 · 시험이 있습니다.\
 문의 · 고칠 점은 Issues로 남겨 주세요. 문서와 본보기는 MIT입니다.

@@ -1,0 +1,24 @@
+[
+  {
+    "name": "본보기 입력(examples/fit_report.json)",
+    "tool": "fit_report",
+    "from": "examples/fit_report.json"
+  },
+  {
+    "name": "글 폭을 넘는 줄",
+    "tool": "fit_report",
+    "arguments": {
+      "title": "가상동 골목길 정비 계획",
+      "lines": [
+        { "level": "제목", "text": "가상동 골목길 정비 계획" },
+        { "level": "□", "text": "추진개요" },
+        { "level": "ㅇ", "text": "가상동 골목길 12개 구간의 보도 파손 · 불법 적치물 · 가로등 고장을 한꺼번에 살펴 정비함" }
+      ]
+    }
+  },
+  {
+    "name": "층위 안내(report_guide)",
+    "tool": "report_guide",
+    "arguments": {}
+  }
+]
