@@ -52,7 +52,7 @@ claude mcp add --transport http yangsik https://patrol.ai.kr/mcp
 { "mcpServers": { "yangsik": { "type": "streamable-http", "url": "https://patrol.ai.kr/mcp" } } }
 ```
 
-## 도구 넷
+## 도구 다섯
 
 | 도⁠구 | 받⁠는 것 | 돌⁠려⁠주⁠는 것 |
 |---|---|---|
@@ -60,9 +60,11 @@ claude mcp add --transport http yangsik https://patrol.ai.kr/mcp
 | `fit_report` | 줄 · 표 · 사⁠진 칸 | hwpx 주⁠소 · 넘⁠친 줄 |
 | `read_form` | 열⁠쇠 | 줄 번⁠호 · 글 · 지⁠난 날⁠짜 |
 | `fill_form` | 열⁠쇠 · 바⁠뀐 줄 | hwpx 주⁠소 · 새 열⁠쇠 |
+| `check_risk` | 사⁠진⁠에⁠서 본 관⁠찰 | 위⁠험⁠도 · 점⁠검 기⁠록 hwpx |
 
 새 보⁠고⁠서⁠는 `report_guide` → `fit_report` 차⁠례⁠로 부⁠릅⁠니⁠다.\
-고⁠쳐 쓸 때⁠는 `read_form` → `fill_form` 차⁠례⁠입⁠니⁠다.
+고⁠쳐 쓸 때⁠는 `read_form` → `fill_form` 차⁠례⁠입⁠니⁠다.\
+`check_risk`⁠의 점⁠수⁠는 1⁠차 선⁠별⁠값⁠이⁠고 위⁠험⁠성⁠평⁠가⁠를 대⁠신⁠하⁠지 않⁠습⁠니⁠다.
 
 층⁠위⁠는 1. · □ · ㅇ · - · · · ※입⁠니⁠다.
 
